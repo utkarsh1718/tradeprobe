@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+data/*/pdf/
+!data/pilot/pdf/
+tradeprobe_run/
+tradeprobe_followup/
+.env

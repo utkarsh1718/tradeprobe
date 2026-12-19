@@ -1,0 +1,5 @@
+reportlab
+pypdf
+pillow
+pytesseract
+pytest
